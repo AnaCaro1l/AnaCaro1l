@@ -4,7 +4,7 @@
 
 <br>
 
-Eu sou estudante do curso de Ciência da Computação na Universidade Vila Velha, atualmente trabalho como estágiaria na área de desenvolvimento Front-End na empresa Clik SoftHouse.
+Eu sou estudante do curso de Ciência da Computação na Universidade Vila Velha, meu último trabalho foi como estágiaria na área de desenvolvimento Front-End na empresa Clik SoftHouse durante 1 ano e 3 meses.
       
 <br>
 <br>
